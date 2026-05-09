@@ -1,0 +1,6 @@
+fastapi
+mangum
+anthropic>=0.25.0
+tiktoken
+pydantic
+python-dotenv
